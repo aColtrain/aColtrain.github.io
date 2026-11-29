@@ -7,7 +7,7 @@ function WildlifeCards() {
   return (
     <div>
         <div>
-            <img src= { birdsHero } alt="" className="width100 section__padding" />
+            <img src= { birdsHero } alt="" className="width100 section__sides" />
             <BmIntro
             eyebrow={"Information Design & Visual Storytelling"}
             name= {"Museum Wildlife Information Cards"}

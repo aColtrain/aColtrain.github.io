@@ -2,7 +2,11 @@ import React from 'react'
 import { BmIntro, Employment, ArticleHead, ArticleL, ArticleR, CTA, Scope, EyebrowHeader } from '../../components';
 
 import screens from '../../assets/trueNorth_screens.png';
-import tntAnim from '../../assets/TNT_desktop.gif';
+import tntVis from '../../assets/TNT_visualDesign.png';
+import tntAnim from '../../assets/TNT_desktop.mp4';
+import tntLogo from '../../assets/TNT_logoTL.mp4';
+import tntUX from '../../assets/TNT_UX.png';
+import tntLanding from '../../assets/TNT_landing.png';
 
 function TrueNorthTherapy() {
   return (
@@ -75,6 +79,7 @@ function TrueNorthTherapy() {
             />          
         </div> */}
         <div>
+            <img src={ tntLanding } alt="" className="width100 section__sides" />
             <BmIntro
             eyebrow={"True North Therapy"}
             name={"Building a Digital Experience for a Therapy Practice"}
@@ -84,6 +89,7 @@ function TrueNorthTherapy() {
                 </>
             } 
             />
+            
         </div>
         <div className="section__padding">
             <EyebrowHeader 
@@ -109,6 +115,7 @@ function TrueNorthTherapy() {
             </ul>
         </div>
         <div className="section__padding">
+            <img src={ tntVis } alt="" className="width100" />
             <EyebrowHeader 
             eyebrow={"Brand Strategy"}
             title={"Expressing Identity Through Design"}
@@ -127,7 +134,23 @@ function TrueNorthTherapy() {
                 <li><p>Personal and cohesive: Connect the therapist's identity and values to the visual language across the website, photography, and logo.</p></li>
             </ul>
         </div>
+        <div className="center" style={{ maxWidth: '1008px', margin: '0 auto' }}>
+            <video width="80%" height="auto" controls autoPlay muted loop>
+                <source src={ tntLogo } type="video/mp4" />
+                
+            </video>
+        </div>
         <div className="section__padding">
+            <EyebrowHeader 
+            eyebrow={"Visual Design & Photography"}
+            title={"Building Trust Through Authenticity"}
+            />
+            <p>I used photography of the therapist and her office to give prospective clients a clearer sense of who they might work with and what the space looks like before their first visit.</p>
+            <p>This transparency helps make the experience feel more familiar and can ease uncertainty around reaching out or visiting for the first time.</p>
+            <p>The hand-drawn logo, custom mountain imagery, and earthy color palette carry the nature-inspired brand across the website, creating a cohesive visual experience that feels distinct from a clinical, impersonal aesthetic.</p>
+        </div>
+        <div className="section__padding">
+            <img src={ tntUX } alt="" className="width100" />
             <EyebrowHeader 
             eyebrow={"UX & Information Architechure"}
             title={"Turning Information Into a Clear Path Forward"}
@@ -144,35 +167,25 @@ function TrueNorthTherapy() {
                 <li><p>Accessible, readable layouts: Used typography, spacing, and visual hierarchy to make information easier to scan.</p></li>
             </ul>
         </div>
-        <div className="section__padding">
-            <EyebrowHeader 
-            eyebrow={"Visual Design & Photography"}
-            title={"Building Trust Through Authenticity"}
-            />
-            <p>I paired the visual identity with photos of the therapist and their office to make the experience feel personal and grounded.</p>
-            <p>The photography also adds transparency, helping prospective clients become familiar with the therapist and the physical space before their first visit. This can reduce uncertainty and anxiety when choosing a therapist.</p>
-            <p>A hand-drawn logo, custom imagery, and an earthy color palette create visual continuity across the website while reinforcing the practices approachable, nature-inspired identity.</p>
-            
-        </div>
-        <div className="section__padding">
+        {/* <div className="section__padding">
             <EyebrowHeader 
             eyebrow={"Development & Delivery"}
             title={"Bringing the Experience to Life"}
             />
             <p>I translated the design into a conhesive website, bringing together brand elements, page layouts, service content, and appointment pathways in a unified experience.</p>
             <p>I implemented the website, bridging design and development to carry the visual direction into the final expereince.</p>
-        </div>
+        </div> */}
         <div className="section__padding">
-            
+            <img src={ tntAnim } alt="" className="width100" />
             <EyebrowHeader 
             eyebrow={"Outcome"}
             title={"A Cohesive Brand & Digital Experience"}
             />
             <p>The project brought brand strategy, UX, visual design, photography, and web development together to create a cohesive experience that supports prospective clients in finding the right care while helping the practice build trust, communicate its services, and encourage consultation bookings.</p>
         </div>
-        <div className="section__padding">
+        {/* <div className="section__padding">
             <img src={ screens } alt="" />
-        </div>
+        </div> */}
     </div>
   )
 }

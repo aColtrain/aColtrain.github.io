@@ -7,12 +7,50 @@ import demoScript from '../../assets/delta_videodemo_script.png';
 import demoFilming from '../../assets/delta_demo_filming.png';
 import demoEditing from '../../assets/delta_videodemo_editing.png';
 function VideoDemo() {
+const styles = {
+  wrapper: {
+    position: 'relative',
+    width: '100%',
+    maxWidth: '1008px',
+    margin: '0 auto',
+  },
+  backgroundImg: {
+    width: '100%',
+    height: 'auto',
+    display: 'block',
+  },
+  videoOverlay: {
+    position: 'absolute',
+    top: '11%',
+    left: '25.27%',
+    width: '49.52%',
+    height: '74.5%',
+    zIndex: 10,
+  },
+};
   return (
     <div className="Video Demos">
-        <h1>EMBED VIDEO AND USE IMG AS BACKGROUND</h1>
-        <div className="section__padding">
-            <img className="width100" src= { demoLanding }/>
+        {/* <h1>EMBED VIDEO AND USE IMG AS BACKGROUND</h1> */}
+        <div className="center" style={styles.wrapper}>
+            <img className="" src= { demoLanding } style={styles.backgroundImg}/>
+            <iframe 
+            style={styles.videoOverlay}
+           
+            src="https://www.youtube.com/embed/oqoDtynXY_w?si=0ccHKJzZ587Xb-MP" 
+            title="YouTube video player" 
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            autoplay="1"
+            mute="1"
+            allowfullscreen>
+            
+            </iframe>
         </div>
+        
+        {/* <div className="section__padding">
+            <img className="width100" src= { demoLanding }/>
+        </div> */}
         <BmIntro 
         name= { "Video Demos"}
         

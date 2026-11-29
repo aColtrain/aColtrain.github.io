@@ -7,7 +7,7 @@ function DeltaOutreachBanner() {
   return (
     <div>
         <div>
-            <img src={ bannerHero } alt="" className="width100 section__padding" />
+            
             <BmIntro 
             name= { "Delta SkyPro Engagement Banner"}
             positionDescription={
@@ -17,6 +17,7 @@ function DeltaOutreachBanner() {
                 </>
                 }
             />
+            <img src={ bannerHero } alt="" className="width100 section__sides" />
         </div>
         <div className="section__padding">
             <EyebrowHeader
