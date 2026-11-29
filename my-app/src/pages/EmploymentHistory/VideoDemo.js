@@ -3,9 +3,11 @@ import { ArticleHead, ArticleL, ArticleR, CTA, Scope, Employment,BmIntro } from 
 import { EyebrowHeader } from '../../components';
 import demo from '../../assets/delta_demo.png';
 import demoLanding from '../../assets/delta_videodemo_landing2.png';
+import demoLandingVid from '../../assets/delta_demo_gst.mp4';
 import demoScript from '../../assets/delta_videodemo_script.png';
 import demoFilming from '../../assets/delta_demo_filming.png';
 import demoEditing from '../../assets/delta_videodemo_editing.png';
+
 function VideoDemo() {
 const styles = {
   wrapper: {
@@ -33,7 +35,10 @@ const styles = {
         {/* <h1>EMBED VIDEO AND USE IMG AS BACKGROUND</h1> */}
         <div className="center" style={styles.wrapper}>
             <img className="" src= { demoLanding } style={styles.backgroundImg}/>
-            <iframe 
+            <video width="80%" height="auto" controls autoPlay muted loop style={styles.videoOverlay}>
+                <source src={ demoLandingVid } type="video/mp4" />
+            </video>
+            {/* <iframe 
             style={styles.videoOverlay}
            
             src="https://www.youtube.com/embed/oqoDtynXY_w?si=0ccHKJzZ587Xb-MP" 
@@ -45,7 +50,7 @@ const styles = {
             mute="1"
             allowfullscreen>
             
-            </iframe>
+            </iframe> */}
         </div>
         
         {/* <div className="section__padding">

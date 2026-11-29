@@ -7,7 +7,7 @@ import tntAnim from '../../assets/TNT_desktop.mp4';
 import tntLogo from '../../assets/TNT_logoTL.mp4';
 import tntUX from '../../assets/TNT_UX.png';
 import tntLanding from '../../assets/TNT_landing.png';
-//knjk
+
 
 function TrueNorthTherapy() {
   return (
@@ -176,8 +176,14 @@ function TrueNorthTherapy() {
             <p>I translated the design into a conhesive website, bringing together brand elements, page layouts, service content, and appointment pathways in a unified experience.</p>
             <p>I implemented the website, bridging design and development to carry the visual direction into the final expereince.</p>
         </div> */}
+        <div className="center" style={{ maxWidth: '1008px', margin: '0 auto' }}>
+            <video width="80%" height="auto" controls autoPlay muted loop>
+                <source src={ tntAnim } type="video/mp4" />
+                
+            </video>
+        </div>
         <div className="section__padding">
-            <img src={ tntAnim } alt="" className="width100" />
+            
             <EyebrowHeader 
             eyebrow={"Outcome"}
             title={"A Cohesive Brand & Digital Experience"}
