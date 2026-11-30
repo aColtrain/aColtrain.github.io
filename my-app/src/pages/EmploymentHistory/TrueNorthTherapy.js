@@ -1,4 +1,5 @@
 import React from 'react'
+import { useState, useEffect } from 'react';
 import { BmIntro, Employment, ArticleHead, ArticleL, ArticleR, CTA, Scope, EyebrowHeader } from '../../components';
 
 import screens from '../../assets/trueNorth_screens.png';
@@ -10,6 +11,17 @@ import tntLanding from '../../assets/TNT_landing.png';
 
 
 function TrueNorthTherapy() {
+    const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handleScroll = () => setIsOpen(false);
+    window.addEventListener('scroll', handleScroll, { passive: true });
+
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, [isOpen]);
+
   return (
     <div>
         {/* <div>
@@ -151,7 +163,37 @@ function TrueNorthTherapy() {
             <p>The hand-drawn logo, custom mountain imagery, and earthy color palette carry the nature-inspired brand across the website, creating a cohesive visual experience that feels distinct from a clinical, impersonal aesthetic.</p>
         </div>
         <div className="section__padding">
-            <img src={ tntUX } alt="" className="width100" />
+            <img src={ tntUX } alt="" className="width100" 
+            onClick={() => setIsOpen(true)}
+            // className={className}
+            style={{ cursor: 'zoom-in' }}/>
+            {isOpen && (
+        <div
+          onClick={() => setIsOpen(false)}
+          style={{
+            position: 'fixed',
+            inset: 0,
+            backgroundColor: 'rgba(255, 255, 255, 0.85)',
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            zIndex: 1000,
+            cursor: 'zoom-out',
+          }}
+        >
+          <img
+            src={tntUX}
+            alt={""}
+            style={{
+              maxWidth: '90vw',
+              maxHeight: '90vh',
+              objectFit: 'contain',
+              borderRadius: '8px',
+            }}
+          />
+        </div>
+      )}
+
             <EyebrowHeader 
             eyebrow={"UX & Information Architechure"}
             title={"Turning Information Into a Clear Path Forward"}
